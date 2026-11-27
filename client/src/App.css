@@ -1,0 +1,302 @@
+#root {
+  min-height: 100vh;
+}
+
+.page {
+  width: min(100% - 32px, 920px);
+  margin: 0 auto;
+  padding: 64px 0 32px;
+}
+
+.crud-card {
+  overflow: hidden;
+  padding: 44px 48px 40px;
+  background: #fff;
+  border: 1px solid #e8ebf0;
+  border-radius: 18px;
+  box-shadow: 0 18px 55px rgb(34 48 73 / 7%);
+}
+
+.page-header {
+  margin-bottom: 32px;
+  text-align: center;
+}
+
+.eyebrow {
+  color: #6474db;
+  font-size: 0.72rem;
+  font-weight: 750;
+  letter-spacing: 0.16em;
+}
+
+.page-header h1 {
+  margin: 10px 0 8px;
+  color: #1d2738;
+  font-size: clamp(2rem, 5vw, 2.6rem);
+  letter-spacing: -0.045em;
+  line-height: 1.15;
+}
+
+.page-header p,
+.table-heading p {
+  margin: 0;
+  color: #778195;
+  font-size: 0.94rem;
+}
+
+.record-form {
+  display: flex;
+  flex-direction: column;
+}
+
+.record-form label {
+  margin: 0 0 8px;
+  color: #303b4e;
+  font-size: 0.88rem;
+  font-weight: 650;
+}
+
+.record-form input {
+  width: 100%;
+  min-height: 46px;
+  margin-bottom: 20px;
+  padding: 0 14px;
+  color: #263248;
+  background: #fff;
+  border: 1px solid #dfe4ec;
+  border-radius: 8px;
+  outline: none;
+  transition: border-color 150ms ease, box-shadow 150ms ease;
+}
+
+.record-form input::placeholder {
+  color: #a0a9b8;
+}
+
+.record-form input:focus {
+  border-color: #6979df;
+  box-shadow: 0 0 0 3px rgb(105 121 223 / 14%);
+}
+
+.form-actions,
+.row-actions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.primary-button,
+.cancel-button,
+.edit-button,
+.delete-button {
+  min-height: 40px;
+  padding: 0 17px;
+  border: 0;
+  border-radius: 7px;
+  font: inherit;
+  font-size: 0.88rem;
+  font-weight: 650;
+  cursor: pointer;
+  transition: background-color 150ms ease, transform 150ms ease;
+}
+
+.primary-button {
+  min-height: 44px;
+  padding: 0 22px;
+  color: #fff;
+  background: #5c6fd6;
+}
+
+.primary-button:hover:not(:disabled) {
+  background: #4a5dc2;
+  transform: translateY(-1px);
+}
+
+.cancel-button,
+.edit-button {
+  color: #4859b8;
+  background: #eef0ff;
+}
+
+.cancel-button:hover,
+.edit-button:hover {
+  background: #e2e6ff;
+}
+
+.delete-button {
+  color: #b94754;
+  background: #fff0f1;
+}
+
+.delete-button:hover:not(:disabled) {
+  background: #ffe3e5;
+}
+
+.primary-button:disabled,
+.delete-button:disabled {
+  cursor: wait;
+  opacity: 0.65;
+}
+
+.connection-status,
+.notice-message,
+.error-message {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 20px;
+  margin: 15px 0 0;
+  color: #818a9b;
+  font-size: 0.82rem;
+}
+
+.connection-status.is-connected {
+  color: #377c5b;
+}
+
+.connection-status.is-reconnecting {
+  color: #9a6a22;
+}
+
+.status-dot {
+  width: 8px;
+  height: 8px;
+  flex: 0 0 8px;
+  background: #aab1be;
+  border-radius: 50%;
+}
+
+.is-connected .status-dot {
+  background: #43a878;
+  box-shadow: 0 0 0 3px rgb(67 168 120 / 12%);
+}
+
+.is-reconnecting .status-dot {
+  background: #d29a3f;
+  box-shadow: 0 0 0 3px rgb(210 154 63 / 14%);
+}
+
+.notice-message {
+  color: #377c5b;
+}
+
+.error-message {
+  color: #b43e4b;
+}
+
+.records-section {
+  margin-top: 40px;
+  padding-top: 28px;
+  border-top: 1px solid #edf0f4;
+}
+
+.table-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 18px;
+}
+
+.table-heading h2 {
+  margin: 0 0 4px;
+  color: #253146;
+  font-size: 1.12rem;
+  letter-spacing: -0.02em;
+}
+
+.table-heading p {
+  font-size: 0.82rem;
+}
+
+.table-scroll {
+  overflow-x: auto;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+}
+
+thead {
+  background: #f7f8fb;
+}
+
+th {
+  padding: 12px 14px;
+  color: #747f92;
+  font-size: 0.74rem;
+  font-weight: 700;
+  letter-spacing: 0.07em;
+  text-transform: uppercase;
+}
+
+td {
+  padding: 14px;
+  color: #566174;
+  border-bottom: 1px solid #edf0f4;
+  font-size: 0.9rem;
+}
+
+tbody tr:last-child td {
+  border-bottom: 0;
+}
+
+.record-name {
+  color: #263248;
+  font-weight: 650;
+}
+
+.row-actions {
+  gap: 7px;
+}
+
+.edit-button,
+.delete-button {
+  min-height: 32px;
+  padding: 0 11px;
+  font-size: 0.78rem;
+}
+
+.empty-state {
+  padding: 32px 16px;
+  color: #8992a2;
+  text-align: center;
+}
+
+.page-footer {
+  padding-top: 22px;
+  color: #8a93a3;
+  font-size: 0.78rem;
+  text-align: center;
+}
+
+@media (max-width: 640px) {
+  .page {
+    width: min(100% - 24px, 920px);
+    padding-top: 24px;
+  }
+
+  .crud-card {
+    padding: 32px 20px;
+    border-radius: 14px;
+  }
+
+  th,
+  td {
+    padding: 11px 9px;
+  }
+
+  th {
+    font-size: 0.66rem;
+  }
+
+  td {
+    font-size: 0.82rem;
+  }
+
+  .row-actions {
+    flex-direction: column;
+    align-items: stretch;
+  }
+}
